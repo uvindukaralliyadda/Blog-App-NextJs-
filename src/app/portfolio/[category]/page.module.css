@@ -1,0 +1,19 @@
+.imgContainer {
+    position: relative;
+    width: 200px;
+    height: 300px;
+    margin-top: 20px;
+}
+
+.catTitle {
+    color:#53c2ab;
+}
+
+.item {
+    display: flex;
+    gap: 50px;
+}
+
+.content, .imgContainer {
+    flex: 1;
+}
